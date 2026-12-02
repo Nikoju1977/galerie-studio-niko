@@ -11,12 +11,12 @@
   "author": "Nicolas Julienne — Studio Niko Design",
   "license": "MIT",
   "devDependencies": {
-    "@sparticuz/chromium": "^149.0.0",
+    "@sparticuz/chromium": "149.0.0",
     "esbuild": "^0.20.2",
     "gl": "^8.1.6",
     "jsdom": "^30.0.1",
-    "puppeteer": "^25.10.0",
-    "puppeteer-core": "^25.10.0",
+    "puppeteer": "25.1.0",
+    "puppeteer-core": "25.1.0",
     "three": "^0.160.0"
   },
   "private": true,
